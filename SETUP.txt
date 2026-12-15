@@ -1,0 +1,6 @@
+1. Open or create the public repository sabadeanuj/sabadeanuj.
+2. Upload README.md, assets/ and .github/workflows/ preserving paths.
+3. In Actions, manually run Aurora contribution snake and 3D contribution skyline.
+4. Check workflow logs. The snake is published to output; the skyline is committed to the default branch.
+5. Add real contact and project links in README.md. Review skills and remove those you have not used.
+External stats and workflow actions have not been live-tested. Repository policies may restrict workflow write access. If needed check Settings > Actions > General and branch protection rules.
